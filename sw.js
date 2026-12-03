@@ -13,10 +13,10 @@
  * - Otros dominios (Supabase, la IA, Open Food Facts) NO se tocan: van siempre
  *   a la red y nunca se guardan aquí.
  *
- * `545d546b3830f2b958a27b8eb2f00322` lo sustituye `scripts/web-iphone.mjs` por la huella del bundle,
+ * `aa4da36317207a0942475f09cea5c0ed` lo sustituye `scripts/web-iphone.mjs` por la huella del bundle,
  * así cada publicación estrena caché y borra la anterior.
  */
-const CACHE = 'lumbre-545d546b3830f2b958a27b8eb2f00322';
+const CACHE = 'lumbre-aa4da36317207a0942475f09cea5c0ed';
 // Los textos de los recordatorios (pushWeb.ts). NO es caché de versión: no se
 // borra al publicar, o los avisos llegarían sin título hasta abrir la app.
 const TEXTOS = 'lumbre-avisos';
